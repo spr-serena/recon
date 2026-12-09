@@ -1,0 +1,9 @@
+{
+  "case_id": "009",
+  "repository": "https://github.com/Siteimprove/alfa.git",
+  "adr_path": "docs/architecture/decisions/adr-004.md",
+  "change_commit": "9a089c86ed8195c323e783f121349cc0a010b205",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

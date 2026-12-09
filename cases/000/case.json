@@ -1,0 +1,9 @@
+{
+  "case_id": "000",
+  "repository": "https://github.com/alphagov/gsp.git",
+  "adr_path": "docs/architecture/adr/ADR005-ingress.md",
+  "change_commit": "3246ae21bd3655aad17bfa031fbd16e1f641f8bc",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

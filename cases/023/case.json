@@ -1,0 +1,9 @@
+{
+  "case_id": "023",
+  "repository": "https://github.com/Abelaa/pcmt.git",
+  "adr_path": "doc/arch/adr-001.md",
+  "change_commit": "cf0754d9dfa36a97d528dbeb9093cc66da58d3cb",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

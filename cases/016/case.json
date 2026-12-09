@@ -1,0 +1,9 @@
+{
+  "case_id": "016",
+  "repository": "https://github.com/nulib/meadow.git",
+  "adr_path": "doc/architecture/decisions/0026-reentrant-processes.md",
+  "change_commit": "044ab0ca4d452d95de877b701228dea4bb44ecca",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

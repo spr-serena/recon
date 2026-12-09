@@ -1,0 +1,9 @@
+{
+  "case_id": "018",
+  "repository": "https://github.com/alphagov/content-publisher.git",
+  "adr_path": "docs/adr/0010-sending-email-notifications.md",
+  "change_commit": "cb4b1c047d24f951c80a21abcddc5b59cdb45b9a",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

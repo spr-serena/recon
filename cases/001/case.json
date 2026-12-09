@@ -1,0 +1,9 @@
+{
+  "case_id": "001",
+  "repository": "https://github.com/alphagov/content-publisher.git",
+  "adr_path": "docs/adr/0008-restricted-deletion.md",
+  "change_commit": "126a40b51c5e44edca8c4effac568f12feeda8ba",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

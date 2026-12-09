@@ -1,0 +1,9 @@
+{
+  "case_id": "022",
+  "repository": "https://github.com/zooniverse/front-end-monorepo.git",
+  "adr_path": "docs/arch/adr-29.md",
+  "change_commit": "d39b5d2587564df8a220d45f496a4fc6075b537a",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

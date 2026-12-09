@@ -1,0 +1,9 @@
+{
+  "case_id": "004",
+  "repository": "https://github.com/ministryofjustice/court-case-service.git",
+  "adr_path": "doc/adr/0009-handling-concurrent-db-updates.md",
+  "change_commit": "6365a02ca32b60e7637d9dfc553a4fd9854d8ff7",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

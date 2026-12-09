@@ -1,0 +1,9 @@
+{
+  "case_id": "019",
+  "repository": "https://github.com/ministryofjustice/court-case-service.git",
+  "adr_path": "doc/adr/0007-adopt-kotlin.md",
+  "change_commit": "e099bf14f005091ed2e824c4b020aae2f9318f05",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "017",
+  "repository": "https://github.com/scheduleonce/once-ui.git",
+  "adr_path": "docs/adr/0005-publish-the-library-on-npm.md",
+  "change_commit": "5c75298af593d9d4b580bb093e2d711736cb46a5",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

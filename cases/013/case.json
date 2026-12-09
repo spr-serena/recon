@@ -1,0 +1,9 @@
+{
+  "case_id": "013",
+  "repository": "https://github.com/DFE-Digital/buy-for-your-school.git",
+  "adr_path": "doc/architecture/decisions/0022-use-awsS3-for-storage-requirements.md",
+  "change_commit": "5b7afcc83a71d861a45640a505b1f1284546eba0",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

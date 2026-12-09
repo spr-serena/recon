@@ -1,0 +1,9 @@
+{
+  "case_id": "008",
+  "repository": "https://github.com/psu-libraries/scholarsphere.git",
+  "adr_path": "doc/architecture/decisions/0003-no-derivatives.md",
+  "change_commit": "194f4484b1ed7d15e95e0f51067fd0bb9c0b0448",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

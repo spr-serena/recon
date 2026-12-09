@@ -1,0 +1,9 @@
+{
+  "case_id": "010",
+  "repository": "https://github.com/apache/james-project.git",
+  "adr_path": "src/adr/0018-jmap-new-specs.md",
+  "change_commit": "14295d5a5e2b72449b81847465e04ed3fed7bd60",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

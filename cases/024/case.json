@@ -1,0 +1,9 @@
+{
+  "case_id": "024",
+  "repository": "https://github.com/NERC-CEH/datalab.git",
+  "adr_path": "architecture/decisions/0017-separate-storage-cluster-rather-than-hyper-converged.md",
+  "change_commit": "2259661bc87dba0e7aac5ed87a57b2a9cdb95aa6",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

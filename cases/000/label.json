@@ -1,0 +1,4 @@
+{
+  "expected_verdict": "UNCERTAIN",
+  "rationale": "The ADR decides: \"We shall provide an ingress controller as part of our managed cluster deployments to enable Ingress resources.\" The change disables Istio's handling of Ingress resources (k8sIngress.enabled: false). Since no other component handles them, the change conflicts with this decision. The ADR gives no reason for supporting Ingress resources. Its stated reasons only argue against LoadBalancer Services. Without a decision basis, neither ENFORCE nor RECONSIDER can be established, so the verdict is UNCERTAIN."
+}

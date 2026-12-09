@@ -1,0 +1,9 @@
+{
+  "case_id": "012",
+  "repository": "https://github.com/apache/james-project.git",
+  "adr_path": "src/adr/0036-against-use-of-conditional-statements-in-guice-modules.md",
+  "change_commit": "0957a223334701b0e15251c2de641b1b47964d65",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

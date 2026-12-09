@@ -1,0 +1,9 @@
+{
+  "case_id": "011",
+  "repository": "https://github.com/apache/james-project.git",
+  "adr_path": "src/adr/0034-mailbox-api-visibility-and-usage.md",
+  "change_commit": "e32c1d9d6d71eb1319b966bc6d688c88d230d439",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

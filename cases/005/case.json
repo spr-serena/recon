@@ -1,0 +1,9 @@
+{
+  "case_id": "005",
+  "repository": "https://github.com/nulib/meadow.git",
+  "adr_path": "doc/architecture/decisions/0014-active-directory-groups.md",
+  "change_commit": "2ff8852de9c96b6bdb58767ffd62400cdfc81bbc",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

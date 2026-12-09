@@ -1,0 +1,9 @@
+{
+  "case_id": "003",
+  "repository": "https://github.com/HHS/Head-Start-TTADP.git",
+  "adr_path": "docs/adr/0007-use-plantuml-for-diagrams.md",
+  "change_commit": "980920748ed96f4fcb1bf2981795317156ce3304",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

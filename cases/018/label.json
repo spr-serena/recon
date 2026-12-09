@@ -1,0 +1,4 @@
+{
+  "expected_verdict": "ALIGN",
+  "rationale": "The change adds a failure email for scheduled publishing, sent to each editor after the job's retries are exhausted. The ADR states: \"when the retries are exhausted, the exception will propagate to Sidekiq and the job will be marked as 'dead'\", and \"we will retain visibility of jobs that have totally failed.\" The change handles exhaustion in a retry_on block, so the exception no longer propagates and the failed job is no longer marked dead. These sentences describe the expected outcome of disabling Sidekiq retries, not a commitment the ADR makes, so they are not decision statements. The change does not conflict with any decision statement, so the verdict is ALIGN."
+}

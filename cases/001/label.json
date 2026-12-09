@@ -1,0 +1,4 @@
+{
+  "expected_verdict": "RECONSIDER",
+  "rationale": "The ADR decides: \"we should do the simplest thing and restrict on all foreign key delete actions.\" The change sets six foreign keys to cascade, so it conflicts with this decision. The ADR's basis is: \"Currently, we don't have any real-world scenarios for deleting stuff from the database.\" The change shows a real deletion scenario: access-limited editions must be removed when production data is synced to integration. The basis no longer holds, so the verdict is RECONSIDER. The ADR's caution against more permissive deletion \"for the convenience of development\" does not apply, because this deletion protects sensitive content rather than serving development convenience. After the cutoff, ADR 0013 (\"Permitted Deletion\", ffa24d0e) revised this decision for the same reason, which corroborates the label; it is not visible to the agents."
+}

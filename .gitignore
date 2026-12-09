@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local environment / secrets
+.env
+.env.*
+
+# Project-generated data
+repos/
+snapshots/
+runs/
+
+# IDE / OS
+.vscode/
+Thumbs.db
+# Paper figures (kept local)
+figures/

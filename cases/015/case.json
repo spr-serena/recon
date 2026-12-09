@@ -1,0 +1,9 @@
+{
+  "case_id": "015",
+  "repository": "https://github.com/uk-gov-mirror/ONSdigital.eq-author-app.git",
+  "adr_path": "docs_old/architecture/0003-replace-rdb-with-json.md",
+  "change_commit": "fc715e0b09f86b6fe802378db30ea2cf90bae01d",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "021",
+  "repository": "https://github.com/psu-libraries/scholarsphere.git",
+  "adr_path": "doc/architecture/decisions/0007-published-date-field.md",
+  "change_commit": "b52db79d789dea6e69fdc8ccb5d525f32f626e8e",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

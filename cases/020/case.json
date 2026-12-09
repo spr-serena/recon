@@ -1,0 +1,9 @@
+{
+  "case_id": "020",
+  "repository": "https://github.com/nulib/meadow.git",
+  "adr_path": "doc/architecture/decisions/0013-use-graphql-for-api.md",
+  "change_commit": "4c1e6e7cdfe29e7838eb696a78e38e25dd3cf4dc",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

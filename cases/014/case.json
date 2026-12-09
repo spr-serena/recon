@@ -1,0 +1,9 @@
+{
+  "case_id": "014",
+  "repository": "https://github.com/ministryofjustice/opg-use-an-lpa.git",
+  "adr_path": "docs/architecture/decisions/0016-logging-and-tracing.md",
+  "change_commit": "b22a1a7884083de781edfce0149a5b48b8f45293",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}

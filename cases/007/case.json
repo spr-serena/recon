@@ -1,0 +1,9 @@
+{
+  "case_id": "007",
+  "repository": "https://github.com/palantir/atlasdb.git",
+  "adr_path": "docs/source/miscellaneous/doc/adr/0005-stop-allowing-embedded-lock-and-timestamp-services-in-production.md",
+  "change_commit": "128ff50e96bf0f77b9fed5b057a32f474d2ccc7c",
+  "cutoff": {
+    "type": "parent_of_change"
+  }
+}
